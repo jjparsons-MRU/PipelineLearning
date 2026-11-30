@@ -7,8 +7,10 @@ Outputs gold_donor_analytics.csv to data/gold/.
 
 import os
 import sys
+import SilverModeler
 from datetime import datetime
 from pathlib import Path
+
 
 file_root = Path(__file__).resolve().parent.parent
 if str(file_root) not in sys.path:
